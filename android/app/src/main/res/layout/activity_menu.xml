@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/fondo"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header"
+            android:clipChildren="true">
+
+            <View
+                android:layout_width="220dp"
+                android:layout_height="220dp"
+                android:layout_gravity="end|top"
+                android:layout_marginTop="-30dp"
+                android:layout_marginEnd="-70dp"
+                android:background="@drawable/bg_circulo"
+                android:backgroundTint="@color/shu" />
+
+            <ImageView
+                android:layout_width="104dp"
+                android:layout_height="104dp"
+                android:layout_gravity="end|top"
+                android:layout_marginTop="78dp"
+                android:layout_marginEnd="14dp"
+                android:contentDescription="@null"
+                android:src="@drawable/ilus_torii"
+                app:tint="@color/sumi" />
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom"
+                android:adjustViewBounds="true"
+                android:contentDescription="@null"
+                android:scaleType="fitXY"
+                android:src="@drawable/ilus_olas" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="24dp"
+                android:paddingTop="72dp"
+                android:paddingBottom="72dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="serif"
+                    android:letterSpacing="0.2"
+                    android:text="Bienvenido/a"
+                    android:textColor="@color/blancoSuave"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/lblBienvenida"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:fontFamily="serif"
+                    android:textColor="#FFFFFF"
+                    android:textSize="30sp"
+                    android:textStyle="bold" />
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/lblDepto"
+                        style="@style/Chip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="@color/blancoTransparente"
+                        android:textColor="#FFFFFF" />
+
+                    <TextView
+                        android:id="@+id/lblRol"
+                        style="@style/Chip"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:backgroundTint="@color/washi"
+                        android:textColor="@color/sumi" />
+                </LinearLayout>
+            </LinearLayout>
+        </FrameLayout>
+
+        <TextView
+            style="@style/Etiqueta"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="22dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="6dp"
+            android:text="¿Qué deseas hacer?"
+            android:textAllCaps="false" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <include
+                android:id="@+id/opcionAccesos"
+                layout="@layout/item_menu" />
+
+            <include
+                android:id="@+id/opcionBarrera"
+                layout="@layout/item_menu" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/filaAdmin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp">
+
+            <include
+                android:id="@+id/opcionSensores"
+                layout="@layout/item_menu" />
+
+            <include
+                android:id="@+id/opcionUsuarios"
+                layout="@layout/item_menu" />
+        </LinearLayout>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1" />
+
+        <ImageView
+            android:id="@+id/imgSakura"
+            android:layout_width="180dp"
+            android:layout_height="150dp"
+            android:layout_gravity="end"
+            android:contentDescription="@null"
+            android:scaleX="-1"
+            android:src="@drawable/ilus_sakura_animada" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSalir"
+            style="@style/Widget.Material3.Button.OutlinedButton.Icon"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:minHeight="40dp"
+            android:paddingHorizontal="20dp"
+            android:fontFamily="serif"
+            android:letterSpacing="0.05"
+            android:text="Cerrar sesión"
+            android:textColor="@color/shu"
+            android:textSize="14sp"
+            app:backgroundTint="@color/washi"
+            app:cornerRadius="20dp"
+            app:icon="@drawable/ic_logout"
+            app:iconGravity="textStart"
+            app:iconTint="@color/shu"
+            app:strokeColor="@color/shu"
+            app:strokeWidth="1dp" />
+    </LinearLayout>
+</ScrollView>

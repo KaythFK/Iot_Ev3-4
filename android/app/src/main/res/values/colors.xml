@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="sumi">#232220</color>
+    <color name="shu">#C0392B</color>
+    <color name="washi">#FFFDF7</color>
+    <color name="primario">#232220</color>
+    <color name="primarioClaro">#C0392B</color>
+    <color name="azulClaro">#F5E3DF</color>
+    <color name="fondo">#F6F1E6</color>
+    <color name="texto">#1F1D1A</color>
+    <color name="textoSuave">#7A7268</color>
+    <color name="borde">#E2D9C8</color>
+    <color name="verde">#5E7E3B</color>
+    <color name="verdeClaro">#E7EDDA</color>
+    <color name="rojo">#B5342A</color>
+    <color name="rojoClaro">#F6E1DD</color>
+    <color name="ambar">#A97C24</color>
+    <color name="ambarClaro">#F3EAD3</color>
+    <color name="morado">#6E5A8A</color>
+    <color name="moradoClaro">#ECE6F1</color>
+    <color name="gris">#9A938A</color>
+    <color name="grisClaro">#EFE9DE</color>
+    <color name="blancoSuave">#B3FFFFFF</color>
+    <color name="blancoTransparente">#33FFFFFF</color>
+</resources>

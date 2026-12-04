@@ -1,0 +1,12 @@
+# Credenciales (se suben solo los archivos .ejemplo)
+api/credenciales.php
+arduino/**/secretos.h
+
+# Archivos locales
+/respaldos/
+/captura_*.png
+/video_*.mp4
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

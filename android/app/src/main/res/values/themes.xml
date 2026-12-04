@@ -1,0 +1,141 @@
+<resources>
+
+    <style name="Theme.CondominioIoT" parent="Theme.Material3.Light">
+        <item name="colorPrimary">@color/sumi</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">@color/azulClaro</item>
+        <item name="colorSecondary">@color/shu</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="android:windowBackground">@color/fondo</item>
+        <item name="colorSurface">@color/washi</item>
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorSurfaceContainerLow">@color/washi</item>
+        <item name="colorSurfaceContainerHigh">@color/washi</item>
+        <item name="colorSurfaceContainerHighest">@color/washi</item>
+        <item name="colorOutline">@color/gris</item>
+        <item name="actionBarStyle">@style/BarraApp</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.Material3.Dark.ActionBar</item>
+        <item name="materialCardViewStyle">@style/Tarjeta</item>
+        <item name="textInputStyle">@style/Campo</item>
+        <item name="materialAlertDialogTheme">@style/Dialogo</item>
+    </style>
+
+    <style name="Dialogo" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorSurface">@color/washi</item>
+        <item name="colorSurfaceContainerHigh">@color/washi</item>
+        <item name="alertDialogStyle">@style/EstiloDialogo</item>
+        <item name="materialAlertDialogTitleTextStyle">@style/TituloDialogo</item>
+        <item name="buttonBarPositiveButtonStyle">@style/BotonDialogo</item>
+        <item name="buttonBarNegativeButtonStyle">@style/BotonDialogoSecundario</item>
+    </style>
+
+    <style name="EstiloDialogo" parent="MaterialAlertDialog.Material3">
+        <item name="shapeAppearance">@style/FormaDialogo</item>
+        <item name="backgroundTint">@color/washi</item>
+    </style>
+
+    <style name="FormaDialogo" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="TituloDialogo" parent="MaterialAlertDialog.Material3.Title.Text">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">20sp</item>
+    </style>
+
+    <style name="BotonDialogo" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/shu</item>
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="BotonDialogoSecundario" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/textoSuave</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Theme.CondominioIoT.SinBarra">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.CondominioIoT.Claro" parent="Theme.CondominioIoT.SinBarra">
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="BarraApp" parent="Widget.AppCompat.ActionBar.Solid">
+        <item name="background">@color/sumi</item>
+        <item name="elevation">0dp</item>
+    </style>
+
+    <style name="Tarjeta" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardCornerRadius">6dp</item>
+        <item name="cardBackgroundColor">@color/washi</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="strokeWidth">1dp</item>
+    </style>
+
+    <style name="TarjetaPlana" parent="Tarjeta">
+        <item name="cardCornerRadius">4dp</item>
+    </style>
+
+    <style name="Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxCornerRadiusTopStart">4dp</item>
+        <item name="boxCornerRadiusTopEnd">4dp</item>
+        <item name="boxCornerRadiusBottomStart">4dp</item>
+        <item name="boxCornerRadiusBottomEnd">4dp</item>
+        <item name="boxStrokeColor">@color/sumi</item>
+        <item name="startIconTint">@color/textoSuave</item>
+        <item name="hintTextColor">@color/sumi</item>
+    </style>
+
+    <style name="BotonGrande" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="cornerRadius">4dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Titulo">
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">serif</item>
+    </style>
+
+    <style name="Subtitulo">
+        <item name="android:textColor">@color/textoSuave</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <style name="Etiqueta">
+        <item name="android:textColor">@color/shu</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:textAllCaps">true</item>
+    </style>
+
+    <style name="TituloBarra" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">serif</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+
+    <style name="Chip">
+        <item name="android:background">@drawable/bg_chip</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <item name="android:paddingTop">3dp</item>
+        <item name="android:paddingBottom">3dp</item>
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+</resources>
