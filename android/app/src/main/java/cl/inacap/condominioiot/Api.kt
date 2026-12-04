@@ -11,7 +11,7 @@ import com.android.volley.toolbox.Volley
 import org.json.JSONObject
 
 object Api {
-    const val BASE_URL = "http://TU_IP_ELASTICA/api/"
+    const val BASE_URL = "http://34.203.63.130/api/"
 
     private var cola: RequestQueue? = null
 
