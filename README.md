@@ -42,7 +42,7 @@ Los sensores de prueba (`4094CDA3`, `11223344`) se reemplazan por los UID reales
 ```bash
 sudo dnf install -y git httpd php php-mysqlnd mariadb105-server
 sudo systemctl enable --now httpd mariadb
-sudo git clone URL_DEL_REPOSITORIO /var/www/condominio
+sudo git clone https://github.com/KaythFK/Iot_Ev3-4.git /var/www/condominio
 sudo ln -s /var/www/condominio/api /var/www/html/api
 sudo mysql -e "CREATE DATABASE condominio_iot; CREATE USER 'iot'@'localhost' IDENTIFIED BY 'CLAVE_SEGURA'; GRANT ALL ON condominio_iot.* TO 'iot'@'localhost';"
 sudo mysql condominio_iot < /var/www/condominio/db/01_condominio_iot.sql
