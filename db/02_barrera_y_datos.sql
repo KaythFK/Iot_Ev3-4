@@ -20,7 +20,7 @@ INSERT INTO departamentos (id_departamento, numero, torre, piso) VALUES
 
 -- Claves de prueba: admin123 para administradores, oper123 para operadores
 INSERT INTO usuarios (id_usuario, id_departamento, nombre, email, password_hash, estado) VALUES
-  (1, 1, 'Ana Rojas', 'admin1@condominio.cl', '$2y$10$WoXeZZmdwydz6OLUOCVqleseBHWoexAXeiE4nPqNDWCpjMvJF264O', 'ACTIVO'),
+  (1, 1, 'Gordolada', 'admin1@condominio.cl', '$2y$10$WoXeZZmdwydz6OLUOCVqleseBHWoexAXeiE4nPqNDWCpjMvJF264O', 'ACTIVO'),
   (2, 1, 'Oscar Pérez', 'oper1@condominio.cl', '$2y$10$kKE0YeHP1bGsP6rwj9GqmuZr0qVqQ20PkwD8Jv.vY/DL7wHVLDnXO', 'ACTIVO'),
   (3, 2, 'Beatriz Soto', 'admin2@condominio.cl', '$2y$10$WoXeZZmdwydz6OLUOCVqleseBHWoexAXeiE4nPqNDWCpjMvJF264O', 'ACTIVO');
 

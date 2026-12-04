@@ -26,7 +26,11 @@ object Estilo {
         barra?.setNavigationOnClickListener { activity.finish() }
         val inferiorOriginal = raiz.paddingBottom
         ViewCompat.setOnApplyWindowInsetsListener(raiz) { vista, insets ->
-            val sistema = insets.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime())
+            // El fondo pasa por detrás de las barras; solo el contenido se aparta de ellas
+            val sistema = insets.getInsets(
+                WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.ime() or
+                    WindowInsetsCompat.Type.displayCutout()
+            )
             barra?.updatePadding(top = sistema.top)
             vista.updatePadding(bottom = inferiorOriginal + sistema.bottom)
             insets
