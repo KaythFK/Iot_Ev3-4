@@ -122,6 +122,22 @@
         <item name="android:textAllCaps">true</item>
     </style>
 
+    <!-- Título de marca (estilo A): pantalla de inicio -->
+    <style name="TituloMarca">
+        <item name="android:textColor">@color/sumi</item>
+        <item name="android:textSize">28sp</item>
+        <!-- Shippori Mincho B1 recortada a las letras de "Condominio IoT" y "Control de Acceso" (OFL) -->
+        <item name="android:fontFamily">@font/shippori_extrabold</item>
+        <item name="android:letterSpacing">0.03</item>
+    </style>
+
+    <style name="SubtituloMarca">
+        <item name="android:textColor">@color/textoSuave</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:fontFamily">@font/shippori_semibold</item>
+        <item name="android:letterSpacing">0.18</item>
+    </style>
+
     <style name="TituloBarra" parent="TextAppearance.Material3.TitleLarge">
         <item name="android:fontFamily">serif</item>
         <item name="android:textStyle">bold</item>

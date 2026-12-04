@@ -13,7 +13,7 @@
         android:usesCleartextTraffic="true">
 
         <activity
-            android:name=".LoginActivity"
+            android:name=".InicioActivity"
             android:exported="true"
             android:theme="@style/Theme.CondominioIoT.Claro">
             <intent-filter>
@@ -21,6 +21,7 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity android:name=".LoginActivity" android:theme="@style/Theme.CondominioIoT.Claro" />
         <activity android:name=".MenuActivity" android:label="Condominio IoT" android:theme="@style/Theme.CondominioIoT.SinBarra" />
         <activity android:name=".AccesosActivity" android:label="Accesos" android:parentActivityName=".MenuActivity" />
         <activity android:name=".BarreraActivity" android:label="Barrera" android:parentActivityName=".MenuActivity" />

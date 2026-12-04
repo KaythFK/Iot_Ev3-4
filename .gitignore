@@ -6,7 +6,9 @@ arduino/**/secretos.h
 /respaldos/
 /captura_*.png
 /video_*.mp4
+*.apk
 .idea/
+.claude/
 *.iml
 .DS_Store
 Thumbs.db
