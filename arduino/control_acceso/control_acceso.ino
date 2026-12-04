@@ -143,6 +143,13 @@ void setup() {
   Serial.begin(115200);
   SPI.begin();
   rfid.PCD_Init();
+  delay(50);
+  // Versiones conocidas del RC522 (originales y clones). Otro valor = cables o alimentación
+  byte version = rfid.PCD_ReadRegister(MFRC522::VersionReg);
+  bool lectorOk = version == 0x88 || version == 0x90 || version == 0x91 || version == 0x92 ||
+                  version == 0x12 || version == 0xB2;
+  Serial.printf("\nRC522 version: 0x%02X %s\n", version,
+                lectorOk ? "-> OK" : "-> NO RESPONDE BIEN, revisar cables y alimentacion");
   aro.begin();
   aro.setBrightness(60);
   barrera.attach(SERVO_PIN);
