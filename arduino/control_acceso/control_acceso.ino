@@ -119,6 +119,10 @@ void consultarComando() {
   if (comando == "ABRIR") abrirBarrera(false);
   else if (comando == "PERMITIR") abrirBarrera(true);
   else if (comando == "CERRAR") cerrarBarrera();
+  else if (comando == "DENEGAR") {
+    denegar();
+    reportarEstado(abierta ? "ABIERTA" : "CERRADA");
+  }
 }
 
 void conectarWifi() {

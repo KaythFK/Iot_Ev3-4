@@ -7,7 +7,7 @@ DROP TABLE IF EXISTS barrera;
 CREATE TABLE barrera (
   id_barrera int NOT NULL,
   estado enum('ABIERTA','CERRADA') COLLATE utf8mb3_spanish_ci NOT NULL DEFAULT 'CERRADA',
-  comando enum('NINGUNO','ABRIR','CERRAR','PERMITIR') COLLATE utf8mb3_spanish_ci NOT NULL DEFAULT 'NINGUNO',
+  comando enum('NINGUNO','ABRIR','CERRAR','PERMITIR','DENEGAR') COLLATE utf8mb3_spanish_ci NOT NULL DEFAULT 'NINGUNO',
   actualizado datetime NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   PRIMARY KEY (id_barrera)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb3 COLLATE=utf8mb3_spanish_ci;

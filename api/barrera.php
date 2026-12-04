@@ -35,7 +35,8 @@ $acciones = [
 ];
 
 if ($accion === 'denegar') {
-    responder(['ok' => true, 'mensaje' => 'Acceso denegado, la barrera se mantiene cerrada'] + estadoBarrera($pdo));
+    $pdo->exec("UPDATE barrera SET comando = 'DENEGAR' WHERE id_barrera = 1");
+    responder(['ok' => true, 'mensaje' => 'Acceso denegado: el aro se mantiene en rojo y la barrera no se mueve'] + estadoBarrera($pdo));
 }
 if (!isset($acciones[$accion])) {
     error('Acción no válida');
